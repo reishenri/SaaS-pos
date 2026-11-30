@@ -4,7 +4,7 @@ import com.Saas.modal.Category;
 import com.Saas.payload.dto.CategoryDTO;
 
 public class CategoryMapper {
-    public static Category toDTO(Category category) {
+    public static CategoryDTO toDTO(Category category) {
         return CategoryDTO.builder()
                 .id(category.getId())
                 .name(category.getName())

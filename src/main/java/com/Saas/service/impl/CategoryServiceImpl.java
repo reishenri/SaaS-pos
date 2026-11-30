@@ -9,7 +9,6 @@ import com.Saas.modal.User;
 import com.Saas.payload.dto.CategoryDTO;
 import com.Saas.repository.CategoryRepository;
 import com.Saas.repository.StoreRepository;
-import com.Saas.repository.UserRepository;
 import com.Saas.service.CategoryService;
 import com.Saas.service.UserService;
 import lombok.RequiredArgsConstructor;
@@ -44,8 +43,8 @@ public class CategoryServiceImpl implements CategoryService {
     }
 
     @Override
-    public List<CategoryDTO> getAllCategoriesByStory(Long storyId) {
-        List<Category> categories = categoryRepository.findByStoryId(storyId);
+    public List<CategoryDTO> getCategoriesByStore(Long storeId) {
+        List<Category> categories = categoryRepository.findByStoreId(storeId);
 
         return categories.stream()
                 .map(

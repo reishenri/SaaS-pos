@@ -7,6 +7,6 @@ import java.util.List;
 
 public interface CategoryRepository extends JpaRepository<Category, Long> {
 
-    List<Category> findByStoryId(Long storyId);
+    List<Category> findByStoreId(Long storeId);
 
 }

@@ -15,14 +15,14 @@ public class Customer {
 
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
-    private int id;
+    private Long id;
 
     @Column(nullable = false)
     private String fullName;
 
-    private String Email;
+    private String email;
 
-    private String Phone;
+    private String phone;
 
     private LocalDateTime createdAT;
     private LocalDateTime updatedAT;

@@ -30,7 +30,7 @@ public class CategoryController {
     public ResponseEntity<List<CategoryDTO>> getCategoryById(
             @PathVariable Long storeId) throws Exception {
         return ResponseEntity.ok(
-                categoryService.getAllCategoriesByStory(storeId)
+                categoryService.getCategoriesByStore(storeId)
         );
     }
 

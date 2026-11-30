@@ -15,7 +15,6 @@ import java.util.List;
 public class CustomerController {
 
     private final CustomerService customerService;
-    private final ApiResponse apiResponse;
 
     @PostMapping("")
     public ResponseEntity<Customer> create(@RequestBody Customer customer){
